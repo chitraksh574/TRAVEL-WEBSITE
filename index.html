@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Travel NZ offers small-group tours, local guides and flexible itineraries across New Zealand's North and South Islands.">
+  <title>Travel NZ | New Zealand, Made Unforgettable</title>
+
+  <!-- Fonts used in the Figma design: Lexend (body), Alegreya SC (headings), Kalam (logo) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Alegreya+SC:wght@700&family=Kalam:wght@700&family=Lexend:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="page-home">
+
+  <!-- ===== Site header (shared on all pages) ===== -->
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="site-logo" aria-label="Travel NZ home">
+        <img src="images/icons/logo-travel.svg" alt="" class="site-logo__icon">
+        <span class="site-logo__text">Travel NZ</span>
+      </a>
+
+      <!-- Main navigation: inline on desktop, slide-in panel on tablet and mobile -->
+      <nav class="main-nav" id="main-nav" aria-label="Main navigation">
+        <button class="main-nav__close" type="button" aria-label="Close menu">
+          <img src="images/icons/close.svg" alt="">
+        </button>
+        <ul class="main-nav__list">
+          <li><a href="index.html" class="main-nav__link is-active" aria-current="page">Home</a></li>
+          <li><a href="tour.html" class="main-nav__link">Tours</a></li>
+          <li><a href="about.html" class="main-nav__link">About Us</a></li>
+          <li><a href="contact.html" class="main-nav__link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <a href="contact.html" class="btn btn-primary header-cta">Book Now</a>
+
+      <!-- Hamburger button (shown on tablet and mobile only) -->
+      <button class="nav-toggle" type="button" aria-label="Open menu" aria-controls="main-nav" aria-expanded="false">
+        <img src="images/icons/menu.svg" alt="">
+      </button>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ===== Hero slideshow (required JS feature) ===== -->
+    <section class="hero" aria-roledescription="carousel" aria-label="New Zealand highlights">
+      <div class="hero-slider" data-slider="hero">
+        <div class="hero-slider__track">
+
+          <!-- Slide 1 -->
+          <div class="hero-slide" role="group" aria-roledescription="slide" aria-label="1 of 3">
+            <img src="images/home/hero-slide-1.jpg" alt="Snow-capped mountains rising above a calm lake under a cloudy sky" class="hero-slide__image">
+            <div class="hero-slide__content">
+              <p class="eyebrow">New Zealand, made unforgettable.</p>
+              <h1 class="hero-slide__title">New Zealand, made unforgettable.</h1>
+              <p class="hero-slide__text">Small-group tours, local guides and flexible itineraries across the North and South Islands</p>
+              <div class="btn-group">
+                <a href="tour.html" class="btn btn-primary">Explore tours</a>
+                <a href="contact.html" class="btn btn-outline-light">Plan with us</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Slide 2 -->
+          <div class="hero-slide" role="group" aria-roledescription="slide" aria-label="2 of 3">
+            <img src="images/home/hero-slide-2.jpg" alt="Steaming turquoise geothermal pool beside a lake in the North Island" class="hero-slide__image">
+            <div class="hero-slide__content">
+              <p class="eyebrow">North Island</p>
+              <h2 class="hero-slide__title hero-slide__title--wide">Coasts, culture and geothermal wonder.</h2>
+              <p class="hero-slide__text">Discover vibrant cities, living Maori culture and landscapes shaped by volcanoes and sea.</p>
+              <div class="btn-group">
+                <a href="tour.html" class="btn btn-primary btn-wide">See North Island tours</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Slide 3 -->
+          <div class="hero-slide" role="group" aria-roledescription="slide" aria-label="3 of 3">
+            <img src="images/home/hero-slide-3.jpg" alt="Two hikers on a lakeside track facing snow-capped Aoraki Mount Cook" class="hero-slide__image">
+            <div class="hero-slide__content">
+              <p class="eyebrow">South Island</p>
+              <h2 class="hero-slide__title hero-slide__title--wide">Big landscapes. Easy planning.</h2>
+              <p class="hero-slide__text">From alpine passes to quiet fiords, we make a remarkable South Island journey simple to arrange.</p>
+              <div class="btn-group">
+                <a href="tour.html" class="btn btn-primary btn-wide">See South Island tours</a>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Slideshow controls -->
+        <div class="hero-slider__controls">
+          <button class="circle-btn" type="button" data-slider-prev aria-label="Previous slide">
+            <svg class="arrow-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M11 5l-7 7 7 7"/></svg>
+          </button>
+          <button class="circle-btn" type="button" data-slider-next aria-label="Next slide">
+            <svg class="arrow-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H4M13 5l7 7-7 7"/></svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- Red trust bar under the hero -->
+      <ul class="trust-bar">
+        <li class="trust-bar__item"><img src="images/icons/guide.svg" alt="">Local New Zealand guides</li>
+        <li class="trust-bar__divider" aria-hidden="true"></li>
+        <li class="trust-bar__item"><img src="images/icons/group.svg" alt="">Small-group options</li>
+        <li class="trust-bar__divider" aria-hidden="true"></li>
+        <li class="trust-bar__item"><img src="images/icons/support.svg" alt="">Flexible trip support</li>
+      </ul>
+    </section>
+
+    <!-- ===== Intro: Travel your way ===== -->
+    <section class="section intro">
+      <div class="container intro__inner">
+        <div class="intro__media">
+          <img src="images/home/travel-your-way.jpg" alt="Smiling traveller with a large backpack reading a map outdoors">
+        </div>
+        <div class="intro__content">
+          <h2 class="section-title">Travel your way</h2>
+          <p class="body-text">Travel NZ helps international visitors discover Aotearoa with thoughtfully planned tours, local knowledge and practical support from the first idea to the final day of the journey.</p>
+          <a href="tour.html" class="btn btn-primary">Explore tours</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Featured tours ===== -->
+    <section class="section featured-tours">
+      <div class="container">
+        <h2 class="section-title section-title--center">Featured tours</h2>
+
+        <div class="tour-grid">
+          <article class="tour-card">
+            <div class="tour-card__media">
+              <img src="images/home/tour-northern-explorer.jpg" alt="Hiker in a beanie reading a map on a boardwalk in a snowy forest">
+              <h3 class="tour-card__label">Northern Explorer</h3>
+            </div>
+            <div class="tour-card__body">
+              <p class="tour-card__meta">7 days · Auckland to Wellington</p>
+              <p class="tour-card__desc">City energy, geothermal landscapes, Māori culture and dramatic central plateau scenery.</p>
+              <div class="tour-card__footer">
+                <p class="tour-card__price">From NZD 1,890</p>
+                <a href="tour.html" class="btn btn-outline-dark">View tour</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="tour-card">
+            <div class="tour-card__media">
+              <img src="images/home/tour-southern-alps.jpg" alt="Aerial view of snow-covered ridges in the Southern Alps">
+              <h3 class="tour-card__label">Southern Alps and Fiords</h3>
+            </div>
+            <div class="tour-card__body">
+              <p class="tour-card__meta">9 days · Christchurch to Queenstown</p>
+              <p class="tour-card__desc">Lakes, alpine roads, short walks and the unforgettable landscapes of Fiordland.</p>
+              <div class="tour-card__footer">
+                <p class="tour-card__price">From NZD 2,790</p>
+                <a href="tour.html" class="btn btn-outline-dark">View tour</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="tour-card">
+            <div class="tour-card__media">
+              <img src="images/home/tour-rotorua.jpg" alt="Steam rising around a traditional hut in a Rotorua geothermal area">
+              <h3 class="tour-card__label">Rotorua Cultural Escape</h3>
+            </div>
+            <div class="tour-card__body">
+              <p class="tour-card__meta">4 days · Auckland and Rotorua</p>
+              <p class="tour-card__desc">A compact journey combining geothermal highlights, local culture and forest adventure.</p>
+              <div class="tour-card__footer">
+                <p class="tour-card__price">From NZD 1,190</p>
+                <a href="tour.html" class="btn btn-outline-dark">View tour</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Why choose Travel NZ ===== -->
+    <section class="section why-us">
+      <div class="container">
+        <div class="section-heading">
+          <h2 class="section-title section-title--center">Why choose Travel NZ</h2>
+          <p class="body-text">We know the country and we know how to plan.</p>
+        </div>
+
+        <div class="feature-grid">
+          <article class="feature-card">
+            <img src="images/icons/plane.svg" alt="" class="feature-card__icon">
+            <h3 class="feature-card__title">Local insight</h3>
+            <p class="feature-card__text">Travel with people who understand the places, conditions and stories behind the journey.</p>
+          </article>
+          <article class="feature-card">
+            <img src="images/icons/planning.svg" alt="" class="feature-card__icon">
+            <h3 class="feature-card__title">Clear planning</h3>
+            <p class="feature-card__text">See practical inclusions, timing and support before you enquire</p>
+          </article>
+          <article class="feature-card">
+            <img src="images/icons/help.svg" alt="" class="feature-card__icon">
+            <h3 class="feature-card__title">Flexible support</h3>
+            <p class="feature-card__text">Choose a ready-made tour or ask us to shape an itinerary around your dates and interests.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Testimonials ===== -->
+    <section class="section testimonials">
+      <div class="container testimonials__inner">
+        <div class="testimonials__media">
+          <img src="images/home/testimonials.jpg" alt="Wooden boardwalk leading through golden tussock towards snowy mountains">
+        </div>
+
+        <div class="testimonials__content" data-slider="testimonials">
+          <h2 class="section-title testimonials__title">Our Testimonials</h2>
+
+          <div class="testimonial-card">
+            <figure class="testimonial is-active">
+              <blockquote class="testimonial__quote">“From the moment we arrived, everything felt effortless. The itinerary was thoughtfully planned, the local guides were fantastic, and we got to experience places we would never have discovered on our own.”</blockquote>
+              <figcaption class="testimonial__author">
+                <img src="images/home/testimonial-avatar.jpg" alt="Smiling woman in a yellow jacket on a mountain hike" class="testimonial__avatar">
+                <span class="testimonial__meta">
+                  <span class="testimonial__name">From Cheryl</span>
+                  <span class="testimonial__tour">Optional Tour Name</span>
+                  <img src="images/icons/stars.svg" alt="Rated 5 out of 5 stars" class="testimonial__stars">
+                </span>
+              </figcaption>
+            </figure>
+            <figure class="testimonial">
+              <blockquote class="testimonial__quote">“Our guide made every day feel personal. We saw the best of Rotorua and Taupō without ever feeling rushed, and every detail was taken care of.”</blockquote>
+              <figcaption class="testimonial__author">
+                <img src="images/home/testimonial-avatar.jpg" alt="Portrait of a Travel NZ guest" class="testimonial__avatar">
+                <span class="testimonial__meta">
+                  <span class="testimonial__name">From James</span>
+                  <span class="testimonial__tour">Rotorua Cultural Escape</span>
+                  <img src="images/icons/stars.svg" alt="Rated 5 out of 5 stars" class="testimonial__stars">
+                </span>
+              </figcaption>
+            </figure>
+            <figure class="testimonial">
+              <blockquote class="testimonial__quote">“Fiordland was the highlight of our lives. The small group meant we had time to stop, ask questions and really enjoy each place along the way.”</blockquote>
+              <figcaption class="testimonial__author">
+                <img src="images/home/testimonial-avatar.jpg" alt="Portrait of a Travel NZ guest" class="testimonial__avatar">
+                <span class="testimonial__meta">
+                  <span class="testimonial__name">From Priya</span>
+                  <span class="testimonial__tour">Southern Alps and Fiords</span>
+                  <img src="images/icons/stars.svg" alt="Rated 5 out of 5 stars" class="testimonial__stars">
+                </span>
+              </figcaption>
+            </figure>
+          </div>
+
+          <div class="testimonials__controls">
+            <button class="square-btn square-btn--solid" type="button" data-slider-prev aria-label="Previous testimonial">
+              <svg class="arrow-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M11 5l-7 7 7 7"/></svg>
+            </button>
+            <button class="square-btn" type="button" data-slider-next aria-label="Next testimonial">
+              <svg class="arrow-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H4M13 5l7 7-7 7"/></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Call to action banner ===== -->
+    <section class="cta-banner">
+      <img src="images/shared/cta-background.jpg" alt="" class="cta-banner__image">
+      <div class="cta-banner__content">
+        <h2 class="cta-banner__title">Ready to find your New Zealand journey?</h2>
+        <div class="btn-group">
+          <a href="tour.html" class="btn btn-primary">Browse all tours</a>
+          <a href="contact.html" class="btn btn-outline-light btn-planner">Talk to a trip planner</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== Site footer (shared on all pages) ===== -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="index.html" class="site-logo site-logo--footer" aria-label="Travel NZ home">
+            <img src="images/icons/logo-travel.svg" alt="" class="site-logo__icon">
+            <span class="site-logo__text">Travel NZ</span>
+          </a>
+          <p class="footer-brand__label">Follow us on:</p>
+          <ul class="social-links">
+            <li><a href="https://www.instagram.com/" class="social-links__item" aria-label="Travel NZ on Instagram"><img src="images/icons/instagram.svg" alt=""></a></li>
+            <li><a href="https://www.facebook.com/" class="social-links__item" aria-label="Travel NZ on Facebook"><img src="images/icons/facebook.svg" alt=""></a></li>
+          </ul>
+        </div>
+
+        <div class="footer-columns">
+          <nav class="footer-col footer-col--explore" aria-label="Explore">
+            <h2 class="footer-col__title">Explore</h2>
+            <ul class="footer-col__list">
+              <li><a href="tour.html">Tours</a></li>
+              <li><a href="tour.html#north-island">North Island</a></li>
+              <li><a href="tour.html#south-island">South Island</a></li>
+              <li><a href="about.html">About Us</a></li>
+            </ul>
+          </nav>
+          <nav class="footer-col footer-col--plan" aria-label="Plan your trip">
+            <h2 class="footer-col__title">Plan Your Trip</h2>
+            <ul class="footer-col__list">
+              <li><a href="tour.html">Explore Tours</a></li>
+              <li><a href="contact.html">Talk to a Trip Planner</a></li>
+              <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+          </nav>
+          <div class="footer-col footer-col--contact">
+            <h2 class="footer-col__title">Contact</h2>
+            <ul class="footer-col__list footer-contact">
+              <li><img src="images/icons/mail.svg" alt=""><a href="mailto:travelNZadventure@gmail.com" class="footer-contact__email">travelNZadventure@gmail.com</a></li>
+              <li><img src="images/icons/phone.svg" alt=""><span>+64 XX XXX XXXX</span></li>
+              <li><img src="images/icons/location.svg" alt=""><span>New Zealand</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>Travel NZ © 2026. All rights reserved.</p>
+        <p><a href="#">Privacy Policy</a> · <a href="#">Terms &amp; Conditions</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact Travel NZ to plan your New Zealand trip. Send an enquiry, call or find us in Auckland.">
+  <title>Contact | Travel NZ</title>
+
+  <!-- Fonts used in the Figma design: Lexend (body), Alegreya SC (headings), Kalam (logo) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Alegreya+SC:wght@700&family=Kalam:wght@700&family=Lexend:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="page-contact">
+
+  <!-- ===== Site header (shared on all pages) ===== -->
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="site-logo" aria-label="Travel NZ home">
+        <img src="images/icons/logo-travel.svg" alt="" class="site-logo__icon">
+        <span class="site-logo__text">Travel NZ</span>
+      </a>
+
+      <!-- Main navigation: inline on desktop, slide-in panel on tablet and mobile -->
+      <nav class="main-nav" id="main-nav" aria-label="Main navigation">
+        <button class="main-nav__close" type="button" aria-label="Close menu">
+          <img src="images/icons/close.svg" alt="">
+        </button>
+        <ul class="main-nav__list">
+          <li><a href="index.html" class="main-nav__link">Home</a></li>
+          <li><a href="tour.html" class="main-nav__link">Tours</a></li>
+          <li><a href="about.html" class="main-nav__link">About Us</a></li>
+          <li><a href="contact.html" class="main-nav__link is-active" aria-current="page">Contact</a></li>
+        </ul>
+      </nav>
+
+      <a href="contact.html" class="btn btn-primary header-cta">Book Now</a>
+
+      <!-- Hamburger button (shown on tablet and mobile only) -->
+      <button class="nav-toggle" type="button" aria-label="Open menu" aria-controls="main-nav" aria-expanded="false">
+        <img src="images/icons/menu.svg" alt="">
+      </button>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ===== Page hero ===== -->
+    <section class="page-hero page-hero--short">
+      <img src="images/contact/contact-hero.jpg" alt="Scenic New Zealand coastline" class="page-hero__image">
+      <div class="page-hero__content">
+        <p class="eyebrow">Contact Travel NZ</p>
+        <h1 class="page-hero__title">Tell us what you are planning.</h1>
+        <a href="#enquiry" class="btn btn-primary">Plan with our team</a>
+      </div>
+    </section>
+
+    <!-- ===== Contact details + enquiry form ===== -->
+    <section class="contact-main">
+      <div class="container contact-main__inner">
+
+        <!-- Left column: contact details and map -->
+        <div class="contact-main__details">
+          <h2 class="section-title contact-main__title">Contact Travel NZ</h2>
+          <ul class="contact-info">
+            <li class="contact-info__item">
+              <span class="contact-info__icon"><img src="images/icons/phone-call.svg" alt=""></span>
+              <div>
+                <p class="contact-info__label">Phone</p>
+                <p class="contact-info__value"><a href="tel:+6400000000">+64 0204XXXXXX</a></p>
+              </div>
+            </li>
+            <li class="contact-info__item">
+              <span class="contact-info__icon"><img src="images/icons/mail.svg" alt=""></span>
+              <div>
+                <p class="contact-info__label">Email</p>
+                <p class="contact-info__value"><a href="mailto:hello@travelnz.example">travelNZadventure@gmail.com</a></p>
+              </div>
+            </li>
+            <li class="contact-info__item">
+              <span class="contact-info__icon"><img src="images/icons/address.svg" alt=""></span>
+              <div>
+                <p class="contact-info__label">Street address</p>
+                <p class="contact-info__value">Auckland, New Zealand</p>
+              </div>
+            </li>
+            <li class="contact-info__item">
+              <span class="contact-info__icon"><img src="images/icons/clock.svg" alt=""></span>
+              <div>
+                <p class="contact-info__label">Hours</p>
+                <p class="contact-info__value">Monday–Friday 9:00 am–5:00 pm New Zealand time</p>
+              </div>
+            </li>
+          </ul>
+
+          <!-- Embedded interactive Google Map (required by the brief) -->
+          <div class="contact-map">
+            <iframe
+              src="https://www.google.com/maps?q=Auckland,+New+Zealand&amp;output=embed"
+              title="Map showing Travel NZ in Auckland, New Zealand"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              allowfullscreen></iframe>
+            <a href="https://www.google.com/maps?q=Auckland,+New+Zealand" class="contact-map__link" target="_blank" rel="noopener">
+              Open in map <img src="images/icons/open.svg" alt="">
+            </a>
+          </div>
+        </div>
+
+        <!-- Right column: enquiry form with HTML validation -->
+        <div class="enquiry" id="enquiry">
+          <h2 class="enquiry__title">Send an enquiry</h2>
+
+          <form class="enquiry__form" id="enquiry-form" action="#" method="post">
+            <div class="form-field">
+              <label class="form-label" for="name">Name <span class="required">*</span></label>
+              <input class="form-control" type="text" id="name" name="name" autocomplete="name" required minlength="2">
+              <p class="form-error" id="name-error" aria-live="polite"></p>
+            </div>
+
+            <div class="form-field">
+              <label class="form-label" for="email">Email <span class="required">*</span></label>
+              <input class="form-control" type="email" id="email" name="email" autocomplete="email" required>
+              <p class="form-error" id="email-error" aria-live="polite"></p>
+            </div>
+
+            <div class="form-field">
+              <label class="form-label" for="country">Country</label>
+              <input class="form-control" type="text" id="country" name="country" autocomplete="country-name">
+            </div>
+
+            <div class="form-field">
+              <label class="form-label" for="topic">What can we help with? <span class="required">*</span></label>
+              <select class="form-control" id="topic" name="topic" required>
+                <option value="general">General question</option>
+                <option value="tour">Question about a tour</option>
+                <option value="custom">Custom itinerary</option>
+                <option value="booking">Existing booking</option>
+              </select>
+            </div>
+
+            <div class="form-field">
+              <label class="form-label" for="tour">Tour of interest</label>
+              <select class="form-control" id="tour" name="tour">
+                <option value="">Select a tour</option>
+                <option>Northern Explorer</option>
+                <option>Southern Icons</option>
+                <option>Rotorua Cultural Escape</option>
+                <option>Fiordland Discovery</option>
+                <option>Coastal Wildlife Journey</option>
+                <option>Custom New Zealand Journey</option>
+              </select>
+            </div>
+
+            <div class="form-field">
+              <label class="form-label" for="dates">Travel dates</label>
+              <input class="form-control" type="date" id="dates" name="dates">
+              <p class="form-error" id="dates-error" aria-live="polite"></p>
+            </div>
+
+            <div class="form-field">
+              <label class="form-label" for="message">Message <span class="required">*</span></label>
+              <textarea class="form-control" id="message" name="message" required minlength="10"></textarea>
+              <p class="form-error" id="message-error" aria-live="polite"></p>
+            </div>
+
+            <p class="form-success" id="form-success" role="status" hidden>Thanks! Your enquiry has been sent. Our team will reply within one business day.</p>
+
+            <button class="btn btn-primary enquiry__submit" type="submit">Send enquiry</button>
+          </form>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ===== FAQ accordion ===== -->
+    <section class="faq">
+      <div class="container faq__inner">
+        <h2 class="section-title section-title--center">Quick Answers</h2>
+        <div class="faq__list" data-accordion>
+          <div class="faq__item">
+            <h3>
+              <button class="faq__question" type="button" aria-expanded="true" aria-controls="faq-1">
+                Can you customise a tour?
+                <span class="faq__icon" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div class="faq__answer" id="faq-1">
+              <p>Yes. Share your dates, preferred pace and interests, and the team can recommend a starting route. Confirm final capability with the business.</p>
+            </div>
+          </div>
+          <div class="faq__item">
+            <h3>
+              <button class="faq__question" type="button" aria-expanded="false" aria-controls="faq-2">
+                What should I include in my enquiry?
+                <span class="faq__icon" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div class="faq__answer" id="faq-2" hidden>
+              <p>Your travel dates, how many people are travelling, the regions you are interested in, your preferred pace and any access or dietary needs.</p>
+            </div>
+          </div>
+          <div class="faq__item">
+            <h3>
+              <button class="faq__question" type="button" aria-expanded="false" aria-controls="faq-3">
+                When will I hear back?
+                <span class="faq__icon" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div class="faq__answer" id="faq-3" hidden>
+              <p>Our team usually replies within one business day (New Zealand time).</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== Site footer (shared on all pages) ===== -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="index.html" class="site-logo site-logo--footer" aria-label="Travel NZ home">
+            <img src="images/icons/logo-travel.svg" alt="" class="site-logo__icon">
+            <span class="site-logo__text">Travel NZ</span>
+          </a>
+          <p class="footer-brand__label">Follow us on:</p>
+          <ul class="social-links">
+            <li><a href="https://www.instagram.com/" class="social-links__item" aria-label="Travel NZ on Instagram"><img src="images/icons/instagram.svg" alt=""></a></li>
+            <li><a href="https://www.facebook.com/" class="social-links__item" aria-label="Travel NZ on Facebook"><img src="images/icons/facebook.svg" alt=""></a></li>
+          </ul>
+        </div>
+
+        <div class="footer-columns">
+          <nav class="footer-col footer-col--explore" aria-label="Explore">
+            <h2 class="footer-col__title">Explore</h2>
+            <ul class="footer-col__list">
+              <li><a href="tour.html">Tours</a></li>
+              <li><a href="tour.html#north-island">North Island</a></li>
+              <li><a href="tour.html#south-island">South Island</a></li>
+              <li><a href="about.html">About Us</a></li>
+            </ul>
+          </nav>
+          <nav class="footer-col footer-col--plan" aria-label="Plan your trip">
+            <h2 class="footer-col__title">Plan Your Trip</h2>
+            <ul class="footer-col__list">
+              <li><a href="tour.html">Explore Tours</a></li>
+              <li><a href="contact.html">Talk to a Trip Planner</a></li>
+              <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+          </nav>
+          <div class="footer-col footer-col--contact">
+            <h2 class="footer-col__title">Contact</h2>
+            <ul class="footer-col__list footer-contact">
+              <li><img src="images/icons/mail.svg" alt=""><a href="mailto:hello@travelnz.co.nz" class="footer-contact__email">hello@travelnz.co.nz</a></li>
+              <li><img src="images/icons/phone.svg" alt=""><span>+64 XX XXX XXXX</span></li>
+              <li><img src="images/icons/location.svg" alt=""><span>New Zealand</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>Travel NZ © 2026. All rights reserved.</p>
+        <p><a href="#">Privacy Policy</a> · <a href="#">Terms &amp; Conditions</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

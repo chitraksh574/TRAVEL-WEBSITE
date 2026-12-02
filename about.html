@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Meet the Travel NZ team and learn how we plan thoughtful, well-supported New Zealand journeys.">
+  <title>About Us | Travel NZ</title>
+
+  <!-- Fonts used in the Figma design: Lexend (body), Alegreya SC (headings), Kalam (logo) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Alegreya+SC:wght@700&family=Kalam:wght@700&family=Lexend:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="page-about">
+
+  <!-- ===== Site header (shared on all pages) ===== -->
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="site-logo" aria-label="Travel NZ home">
+        <img src="images/icons/logo-travel.svg" alt="" class="site-logo__icon">
+        <span class="site-logo__text">Travel NZ</span>
+      </a>
+
+      <!-- Main navigation: inline on desktop, slide-in panel on tablet and mobile -->
+      <nav class="main-nav" id="main-nav" aria-label="Main navigation">
+        <button class="main-nav__close" type="button" aria-label="Close menu">
+          <img src="images/icons/close.svg" alt="">
+        </button>
+        <ul class="main-nav__list">
+          <li><a href="index.html" class="main-nav__link">Home</a></li>
+          <li><a href="tour.html" class="main-nav__link">Tours</a></li>
+          <li><a href="about.html" class="main-nav__link is-active" aria-current="page">About Us</a></li>
+          <li><a href="contact.html" class="main-nav__link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <a href="contact.html" class="btn btn-primary header-cta">Book Now</a>
+
+      <!-- Hamburger button (shown on tablet and mobile only) -->
+      <button class="nav-toggle" type="button" aria-label="Open menu" aria-controls="main-nav" aria-expanded="false">
+        <img src="images/icons/menu.svg" alt="">
+      </button>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ===== Page hero ===== -->
+    <section class="page-hero">
+      <img src="images/about/about-hero.jpg" alt="New Zealand landscape with mountains and a lake" class="page-hero__image">
+      <div class="page-hero__content">
+        <p class="eyebrow">About Travel NZ</p>
+        <h1 class="page-hero__title">Local knowledge. Thoughtful journeys.</h1>
+        <p class="page-hero__text">We help visitors experience New Zealand with more confidence, more context and less planning stress.</p>
+        <a href="contact.html" class="btn btn-primary">Plan with our team</a>
+      </div>
+    </section>
+
+    <!-- ===== Our story ===== -->
+    <section class="story">
+      <div class="container story__inner">
+        <div class="story__media">
+          <img src="images/about/about-story.jpg" alt="Travellers enjoying a New Zealand view together">
+        </div>
+        <div class="story__content">
+          <p class="eyebrow">Our story</p>
+          <h2 class="section-title">Making New Zealand easier to experience.</h2>
+          <p class="body-text">Travel NZ was created to make planning a New Zealand journey clearer and more personal. We bring together practical itineraries, local insight and responsive support so travellers can spend less time untangling logistics and more time understanding the places they visit.</p>
+          <a href="tour.html" class="btn btn-primary">Explore tours</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Our mission ===== -->
+    <section class="mission">
+      <div class="container">
+        <div class="mission__inner">
+          <h2 class="section-title">Our mission</h2>
+          <p class="body-text">To help travellers experience Aotearoa with care, confidence and meaningful local connection.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Why travel with us ===== -->
+    <section class="section">
+      <div class="container">
+        <h2 class="section-title section-title--center">Why Travel With Us</h2>
+        <div class="values-grid">
+          <article class="feature-card">
+            <img src="images/icons/plane.svg" alt="" class="feature-card__icon">
+            <h3 class="feature-card__title">We know the route</h3>
+            <p class="feature-card__text">Itineraries reflect realistic travel times, regional conditions and the rhythm of each place.</p>
+          </article>
+          <article class="feature-card">
+            <img src="images/icons/planning.svg" alt="" class="feature-card__icon">
+            <h3 class="feature-card__title">We keep information clear</h3>
+            <p class="feature-card__text">Tour cards, inclusions and next steps are written so international visitors can compare with confidence.</p>
+          </article>
+          <article class="feature-card">
+            <img src="images/icons/help.svg" alt="" class="feature-card__icon">
+            <h3 class="feature-card__title">We support the whole journey</h3>
+            <p class="feature-card__text">Visitors can ask questions before they travel and know where to find help when plans change.</p>
+          </article>
+          <article class="feature-card">
+            <img src="images/icons/help.svg" alt="" class="feature-card__icon">
+            <h3 class="feature-card__title">We support the whole journey</h3>
+            <p class="feature-card__text">Visitors can ask questions before they travel and know where to find help when plans change.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Meet the team ===== -->
+    <section class="section">
+      <div class="container">
+        <div class="section-heading">
+          <h2 class="section-title section-title--center">Meet the Team</h2>
+          <p class="body-text">The people behind your journey.</p>
+        </div>
+        <div class="team-grid">
+          <article class="team-card">
+            <h3 class="team-card__name">Alex Morgan</h3>
+            <p class="team-card__role">Managing Director</p>
+            <p class="team-card__bio">Alex brings a deep connection to New Zealand travel and a passion for creating thoughtful, well-supported journeys. Alex oversees the customer experience, ensuring every traveller receives clear guidance, practical planning and genuine local insight.</p>
+          </article>
+          <article class="team-card">
+            <h3 class="team-card__name">Sophie Williams</h3>
+            <p class="team-card__role">Lead Guide</p>
+            <p class="team-card__bio">Sophie specialises in North and South Island experiences, from scenic landscapes to local cultural encounters. She brings a warm, knowledgeable perspective to every journey, helping travellers understand the places they visit beyond the usual highlights.</p>
+          </article>
+          <article class="team-card">
+            <h3 class="team-card__name">James Taylor</h3>
+            <p class="team-card__role">Trip Planner</p>
+            <p class="team-card__bio">James turns travel ideas into practical itineraries, balancing dates, interests, pace and logistics. He works closely with travellers to create clear options that feel achievable, flexible and suited to how they want to experience New Zealand.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== How it works ===== -->
+    <section class="section steps">
+      <div class="container">
+        <div class="section-heading">
+          <h2 class="section-title section-title--center">How it works</h2>
+          <p class="body-text">Planning your trip is simple.</p>
+        </div>
+        <ol class="steps-grid" role="list">
+          <li class="step">
+            <span class="step__number" aria-hidden="true">01</span>
+            <h3 class="step__title">Tell us what matters</h3>
+            <p class="step__text">Share dates, interests, pace and any access or dietary needs.</p>
+          </li>
+          <li class="step">
+            <span class="step__number" aria-hidden="true">02</span>
+            <h3 class="step__title">Review a clear option</h3>
+            <p class="step__text">Compare a recommended tour or a tailored outline with transparent inclusions.</p>
+          </li>
+          <li class="step">
+            <span class="step__number" aria-hidden="true">03</span>
+            <h3 class="step__title">Travel with support</h3>
+            <p class="step__text">Receive practical information and a clear way to contact the team.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ===== Call to action banner ===== -->
+    <section class="cta-banner">
+      <img src="images/shared/cta-background.jpg" alt="" class="cta-banner__image">
+      <div class="cta-banner__content">
+        <h2 class="cta-banner__title">Let us help shape your New Zealand experience.</h2>
+        <div class="btn-group">
+          <a href="contact.html" class="btn btn-primary">Contact our team</a>
+          <a href="tour.html" class="btn btn-outline-light btn-planner">Browse tours</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== Site footer (shared on all pages) ===== -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="index.html" class="site-logo site-logo--footer" aria-label="Travel NZ home">
+            <img src="images/icons/logo-travel.svg" alt="" class="site-logo__icon">
+            <span class="site-logo__text">Travel NZ</span>
+          </a>
+          <p class="footer-brand__label">Follow us on:</p>
+          <ul class="social-links">
+            <li><a href="https://www.instagram.com/" class="social-links__item" aria-label="Travel NZ on Instagram"><img src="images/icons/instagram.svg" alt=""></a></li>
+            <li><a href="https://www.facebook.com/" class="social-links__item" aria-label="Travel NZ on Facebook"><img src="images/icons/facebook.svg" alt=""></a></li>
+          </ul>
+        </div>
+
+        <div class="footer-columns">
+          <nav class="footer-col footer-col--explore" aria-label="Explore">
+            <h2 class="footer-col__title">Explore</h2>
+            <ul class="footer-col__list">
+              <li><a href="tour.html">Tours</a></li>
+              <li><a href="tour.html#north-island">North Island</a></li>
+              <li><a href="tour.html#south-island">South Island</a></li>
+              <li><a href="about.html">About Us</a></li>
+            </ul>
+          </nav>
+          <nav class="footer-col footer-col--plan" aria-label="Plan your trip">
+            <h2 class="footer-col__title">Plan Your Trip</h2>
+            <ul class="footer-col__list">
+              <li><a href="tour.html">Explore Tours</a></li>
+              <li><a href="contact.html">Talk to a Trip Planner</a></li>
+              <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+          </nav>
+          <div class="footer-col footer-col--contact">
+            <h2 class="footer-col__title">Contact</h2>
+            <ul class="footer-col__list footer-contact">
+              <li><img src="images/icons/mail.svg" alt=""><a href="mailto:travelNZadventure@gmail.com" class="footer-contact__email">travelNZadventure@gmail.com</a></li>
+              <li><img src="images/icons/phone.svg" alt=""><span>+64 XX XXX XXXX</span></li>
+              <li><img src="images/icons/location.svg" alt=""><span>New Zealand</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>Travel NZ © 2026. All rights reserved.</p>
+        <p><a href="#">Privacy Policy</a> · <a href="#">Terms &amp; Conditions</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

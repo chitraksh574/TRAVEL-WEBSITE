@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Compare New Zealand tours by region, duration and travel style, from the North Island to Fiordland.">
+  <title>Tours | Travel NZ</title>
+
+  <!-- Fonts used in the Figma design: Lexend (body), Alegreya SC (headings), Kalam (logo) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Alegreya+SC:wght@700&family=Kalam:wght@700&family=Lexend:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="page-tour">
+
+  <!-- ===== Site header (shared on all pages) ===== -->
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="site-logo" aria-label="Travel NZ home">
+        <img src="images/icons/logo-travel.svg" alt="" class="site-logo__icon">
+        <span class="site-logo__text">Travel NZ</span>
+      </a>
+
+      <!-- Main navigation: inline on desktop, slide-in panel on tablet and mobile -->
+      <nav class="main-nav" id="main-nav" aria-label="Main navigation">
+        <button class="main-nav__close" type="button" aria-label="Close menu">
+          <img src="images/icons/close.svg" alt="">
+        </button>
+        <ul class="main-nav__list">
+          <li><a href="index.html" class="main-nav__link">Home</a></li>
+          <li><a href="tour.html" class="main-nav__link is-active" aria-current="page">Tours</a></li>
+          <li><a href="about.html" class="main-nav__link">About Us</a></li>
+          <li><a href="contact.html" class="main-nav__link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <a href="contact.html" class="btn btn-primary header-cta">Book Now</a>
+
+      <!-- Hamburger button (shown on tablet and mobile only) -->
+      <button class="nav-toggle" type="button" aria-label="Open menu" aria-controls="main-nav" aria-expanded="false">
+        <img src="images/icons/menu.svg" alt="">
+      </button>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ===== Page hero ===== -->
+    <section class="page-hero">
+      <img src="images/tour/tour-hero.jpg" alt="Small group of hikers walking beside a braided river in a mountain valley" class="page-hero__image">
+      <div class="page-hero__content">
+        <p class="eyebrow">Explore our tours</p>
+        <h1 class="page-hero__title">Find the journey that fits</h1>
+        <p class="page-hero__text">Compare regions, durations and travel styles, then ask our team for details or a tailored option.</p>
+        <a href="contact.html" class="btn btn-primary">Start a custom enquiry</a>
+      </div>
+    </section>
+
+    <!-- ===== Tour filter (JS: filters and sorts the cards below) ===== -->
+    <section class="tour-filter" aria-labelledby="filter-title">
+      <div class="container">
+        <form class="tour-filter__panel" id="tour-filter" aria-describedby="filter-status">
+          <h2 class="tour-filter__title" id="filter-title">Explore our tours</h2>
+          <div class="tour-filter__fields">
+            <div class="form-field">
+              <label class="form-label" for="filter-region">Destination</label>
+              <select class="form-control" id="filter-region" name="region">
+                <option value="all">All regions</option>
+                <option value="north">North Island</option>
+                <option value="south">South Island</option>
+                <option value="flexible">Flexible route</option>
+              </select>
+            </div>
+            <div class="form-field">
+              <label class="form-label" for="filter-duration">Duration</label>
+              <select class="form-control" id="filter-duration" name="duration">
+                <option value="all">Any length</option>
+                <option value="short">Up to 5 days</option>
+                <option value="medium">6 to 9 days</option>
+                <option value="long">10 days or more</option>
+              </select>
+            </div>
+            <div class="form-field">
+              <label class="form-label" for="filter-style">Travel style</label>
+              <select class="form-control" id="filter-style" name="style">
+                <option value="all">All styles</option>
+                <option value="culture">Culture</option>
+                <option value="nature">Nature</option>
+                <option value="walking">Walking</option>
+                <option value="wildlife">Wildlife</option>
+                <option value="tailored">Tailored</option>
+              </select>
+            </div>
+            <div class="form-field">
+              <label class="form-label" for="filter-sort">Sort by</label>
+              <select class="form-control" id="filter-sort" name="sort">
+                <option value="recommended">Recommended</option>
+                <option value="price-low">Price: low to high</option>
+                <option value="price-high">Price: high to low</option>
+                <option value="duration">Shortest first</option>
+              </select>
+            </div>
+          </div>
+          <p class="tour-filter__status" id="filter-status" aria-live="polite">Showing all 6 tours</p>
+        </form>
+      </div>
+    </section>
+
+    <!-- ===== Tour listing ===== -->
+    <section class="tour-list">
+      <div class="container">
+        <h2 class="section-title section-title--center">Featured tours</h2>
+
+        <!-- data-* attributes are read by script.js for filtering, sorting and the lightbox -->
+        <div class="tour-grid" id="tour-grid">
+          <article class="tour-card" id="north-island" data-region="north" data-days="7" data-styles="culture nature" data-price="1890" data-order="1">
+            <div class="tour-card__media">
+              <button class="tour-card__media-btn" type="button" data-lightbox aria-label="Enlarge photo: Northern Explorer">
+                <img src="images/tour/tour-card-1.jpg" alt="Northern Explorer tour scenery in the central North Island">
+              </button>
+              <span class="tour-card__zoom" aria-hidden="true"><img src="images/icons/zoom.svg" alt=""></span>
+              <h3 class="tour-card__label">Northern Explorer</h3>
+            </div>
+            <div class="tour-card__body">
+              <p class="tour-card__meta">7 days | Auckland to Wellington | Culture + nature | From NZD 1,890</p>
+              <p class="tour-card__desc">Meet the North Island through city highlights, geothermal landscapes and the central plateau.</p>
+              <div class="tour-card__actions">
+                <a href="contact.html" class="btn btn-outline-dark">View tour</a>
+                <a href="contact.html" class="text-link">Ask about this tour</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="tour-card" id="south-island" data-region="south" data-days="9" data-styles="nature walking" data-price="2790" data-order="2">
+            <div class="tour-card__media">
+              <button class="tour-card__media-btn" type="button" data-lightbox aria-label="Enlarge photo: Southern Icons">
+                <img src="images/tour/tour-card-2.jpg" alt="Turquoise alpine lake below the Southern Alps">
+              </button>
+              <span class="tour-card__zoom" aria-hidden="true"><img src="images/icons/zoom.svg" alt=""></span>
+              <h3 class="tour-card__label">Southern Icons</h3>
+            </div>
+            <div class="tour-card__body">
+              <p class="tour-card__meta">9 days | Christchurch to Queenstown | Scenery + walking | From NZD 2,790</p>
+              <p class="tour-card__desc">Cross alpine country, pause beside turquoise lakes and finish among the landscapes of Fiordland.</p>
+              <div class="tour-card__actions">
+                <a href="contact.html" class="btn btn-outline-dark">View tour</a>
+                <a href="contact.html" class="text-link">Ask about this tour</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="tour-card" data-region="north" data-days="4" data-styles="culture" data-price="1190" data-order="3">
+            <div class="tour-card__media">
+              <button class="tour-card__media-btn" type="button" data-lightbox aria-label="Enlarge photo: Rotorua Cultural Escape">
+                <img src="images/tour/tour-card-3.jpg" alt="Geothermal steam and forest near Rotorua">
+              </button>
+              <span class="tour-card__zoom" aria-hidden="true"><img src="images/icons/zoom.svg" alt=""></span>
+              <h3 class="tour-card__label">Rotorua Cultural Escape</h3>
+            </div>
+            <div class="tour-card__body">
+              <p class="tour-card__meta">4 days | Auckland and Rotorua | Culture | From NZD 1,190</p>
+              <p class="tour-card__desc">Explore geothermal activity, forest trails and experiences led by local cultural hosts.</p>
+              <div class="tour-card__actions">
+                <a href="contact.html" class="btn btn-outline-dark">View tour</a>
+                <a href="contact.html" class="text-link">Ask about this tour</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="tour-card" data-region="south" data-days="5" data-styles="nature" data-price="1590" data-order="4">
+            <div class="tour-card__media">
+              <button class="tour-card__media-btn" type="button" data-lightbox aria-label="Enlarge photo: Fiordland Discovery">
+                <img src="images/tour/tour-card-4.jpg" alt="Steep green cliffs rising from the water at Milford Sound">
+              </button>
+              <span class="tour-card__zoom" aria-hidden="true"><img src="images/icons/zoom.svg" alt=""></span>
+              <h3 class="tour-card__label">Fiordland Discovery</h3>
+            </div>
+            <div class="tour-card__body">
+              <p class="tour-card__meta">5 days | Queenstown return | Nature | From NZD 1,590</p>
+              <p class="tour-card__desc">Combine Te Anau, Milford Sound and flexible time to enjoy the region at a comfortable pace</p>
+              <div class="tour-card__actions">
+                <a href="contact.html" class="btn btn-outline-dark">View tour</a>
+                <a href="contact.html" class="text-link">Ask about this tour</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="tour-card" data-region="south" data-days="6" data-styles="wildlife nature" data-price="1790" data-order="5">
+            <div class="tour-card__media">
+              <button class="tour-card__media-btn" type="button" data-lightbox aria-label="Enlarge photo: Coastal Wildlife Journey">
+                <img src="images/tour/tour-card-5.jpg" alt="Rugged Kaikōura coastline with mountains behind">
+              </button>
+              <span class="tour-card__zoom" aria-hidden="true"><img src="images/icons/zoom.svg" alt=""></span>
+              <h3 class="tour-card__label">Coastal Wildlife Journey</h3>
+            </div>
+            <div class="tour-card__body">
+              <p class="tour-card__meta">6 days | Christchurch to Nelson | Wildlife | From NZD 1,790</p>
+              <p class="tour-card__desc">Follow the coast through Kaikoura and Marlborough with wildlife and food-focused stops.</p>
+              <div class="tour-card__actions">
+                <a href="contact.html" class="btn btn-outline-dark">View tour</a>
+                <a href="contact.html" class="text-link">Ask about this tour</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="tour-card" data-region="flexible" data-days="5-14" data-styles="tailored" data-price="99999" data-order="6">
+            <div class="tour-card__media">
+              <button class="tour-card__media-btn" type="button" data-lightbox aria-label="Enlarge photo: Custom New Zealand Journey">
+                <img src="images/tour/tour-card-6.jpg" alt="Open road winding through New Zealand countryside">
+              </button>
+              <span class="tour-card__zoom" aria-hidden="true"><img src="images/icons/zoom.svg" alt=""></span>
+              <h3 class="tour-card__label">Custom New Zealand Journey</h3>
+            </div>
+            <div class="tour-card__body">
+              <p class="tour-card__meta">5-14 days | Flexible route | Tailored | Price on request</p>
+              <p class="tour-card__desc">Tell us your dates, interests and pace; our trip planners will shape a practical starting itinerary.</p>
+              <div class="tour-card__actions">
+                <a href="contact.html" class="btn btn-outline-dark">View tour</a>
+                <a href="contact.html" class="text-link">Ask about this tour</a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <p class="no-results" id="no-results" hidden>No tours match those filters. Try another option, or <a href="contact.html" class="text-link">ask us for a custom trip</a>.</p>
+      </div>
+    </section>
+
+    <!-- ===== Spotlight tour ===== -->
+    <section class="section">
+      <div class="container">
+        <div class="spotlight">
+          <img src="images/tour/spotlight-southern-alps.jpg" alt="Boardwalk through golden tussock towards Aoraki Mount Cook" class="spotlight__image">
+          <div class="spotlight__content">
+            <p class="eyebrow">South Island</p>
+            <h2 class="spotlight__title">Southern Alps &amp; Fiords</h2>
+            <p class="body-text spotlight__meta">9 days · Christchurch → Queenstown · Small group</p>
+            <a href="contact.html" class="btn btn-outline-light">From NZD 2,790</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== What's included ===== -->
+    <section class="inclusions">
+      <div class="container">
+        <div class="inclusions__inner">
+          <div>
+            <h2 class="inclusions__title">Included</h2>
+            <ul class="check-list">
+              <li><img src="images/icons/tick.svg" alt="">Accommodation</li>
+              <li><img src="images/icons/tick.svg" alt="">Local guide</li>
+              <li><img src="images/icons/tick.svg" alt="">Selected activities</li>
+            </ul>
+          </div>
+          <div>
+            <h2 class="inclusions__title">Not included</h2>
+            <ul class="check-list">
+              <li><img src="images/icons/cross.svg" alt="">International flights</li>
+              <li><img src="images/icons/cross.svg" alt="">Travel insurance</li>
+              <li><img src="images/icons/cross.svg" alt="">Personal expenses</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Call to action banner ===== -->
+    <section class="cta-banner">
+      <img src="images/shared/cta-background.jpg" alt="" class="cta-banner__image">
+      <div class="cta-banner__content">
+        <h2 class="cta-banner__title">Need a trip built around your dates?</h2>
+        <p class="cta-banner__text">Share your travel window, interests and pace. We will help you shape a practical New Zealand itinerary.</p>
+        <a href="contact.html" class="btn btn-primary btn-planner">Request a custom itinerary</a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== Lightbox (new JS feature: enlarges tour photos) ===== -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Tour photo viewer" aria-hidden="true">
+    <button class="lightbox__close" type="button" aria-label="Close photo viewer">
+      <img src="images/icons/close.svg" alt="">
+    </button>
+    <button class="circle-btn lightbox__nav lightbox__nav--prev" type="button" aria-label="Previous photo">
+      <svg class="arrow-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M11 5l-7 7 7 7"/></svg>
+    </button>
+    <figure class="lightbox__figure">
+      <img src="" alt="" class="lightbox__image">
+      <figcaption class="lightbox__caption"></figcaption>
+      <p class="lightbox__counter"></p>
+    </figure>
+    <button class="circle-btn lightbox__nav lightbox__nav--next" type="button" aria-label="Next photo">
+      <svg class="arrow-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H4M13 5l7 7-7 7"/></svg>
+    </button>
+  </div>
+
+  <!-- ===== Site footer (shared on all pages) ===== -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="index.html" class="site-logo site-logo--footer" aria-label="Travel NZ home">
+            <img src="images/icons/logo-travel.svg" alt="" class="site-logo__icon">
+            <span class="site-logo__text">Travel NZ</span>
+          </a>
+          <p class="footer-brand__label">Follow us on:</p>
+          <ul class="social-links">
+            <li><a href="https://www.instagram.com/" class="social-links__item" aria-label="Travel NZ on Instagram"><img src="images/icons/instagram.svg" alt=""></a></li>
+            <li><a href="https://www.facebook.com/" class="social-links__item" aria-label="Travel NZ on Facebook"><img src="images/icons/facebook.svg" alt=""></a></li>
+          </ul>
+        </div>
+
+        <div class="footer-columns">
+          <nav class="footer-col footer-col--explore" aria-label="Explore">
+            <h2 class="footer-col__title">Explore</h2>
+            <ul class="footer-col__list">
+              <li><a href="tour.html">Tours</a></li>
+              <li><a href="tour.html#north-island">North Island</a></li>
+              <li><a href="tour.html#south-island">South Island</a></li>
+              <li><a href="about.html">About Us</a></li>
+            </ul>
+          </nav>
+          <nav class="footer-col footer-col--plan" aria-label="Plan your trip">
+            <h2 class="footer-col__title">Plan Your Trip</h2>
+            <ul class="footer-col__list">
+              <li><a href="tour.html">Explore Tours</a></li>
+              <li><a href="contact.html">Talk to a Trip Planner</a></li>
+              <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+          </nav>
+          <div class="footer-col footer-col--contact">
+            <h2 class="footer-col__title">Contact</h2>
+            <ul class="footer-col__list footer-contact">
+              <li><img src="images/icons/mail.svg" alt=""><a href="mailto:travelNZadventure@gmail.com" class="footer-contact__email">travelNZadventure@gmail.com</a></li>
+              <li><img src="images/icons/phone.svg" alt=""><span>+64 XX XXX XXXX</span></li>
+              <li><img src="images/icons/location.svg" alt=""><span>New Zealand</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>Travel NZ © 2026. All rights reserved.</p>
+        <p><a href="#">Privacy Policy</a> · <a href="#">Terms &amp; Conditions</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
