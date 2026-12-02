@@ -1,8 +1,5 @@
 # Travel NZ – Responsive Website
 
-**BACT7503 – Web Programming · Assessment 2: Implementation of a Website to a Client Brief**
-
-
 A fully responsive four-page Travel NZ website, implemented from the approved Figma design in Assessment 1. Built with semantic HTML5, CSS3 (Flexbox, Grid, media queries) and vanilla JavaScript. No frameworks or libraries.
 
 ## Pages
